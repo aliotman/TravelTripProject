@@ -1,0 +1,11 @@
+﻿@model TravelTripProject.Models.Siniflar.BlogYorum
+<div class="comments">
+    <h3>SON YORUMLAR</h3>
+    @foreach (var item in Model.Deger2.Take(3))
+    {
+        <ul>
+            <li><a href="/Blog/BlogDetay/@item.Blog.ID">@item.Blog.Baslik </a> blog yazısı için <b>@item.KullaniciAdi</b> kullanıcısının yorumu</li>
+        </ul>
+    }
+</div>
+
